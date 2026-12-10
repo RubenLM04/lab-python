@@ -1,0 +1,80 @@
+Time taken by reduction operation: 0.17459607124328613 seconds
+180 ms ± 54.7 μs per loop (mean ± std. dev. of 2 runs, 10 loops each)
+
+ 	 Computing the sum of numbers in the range [0, value): 49999995000000
+
+Time taken by reduction operation with for loop: 0.12843084335327148 seconds
+Time taken by reduction operation with sum op: 0.027216196060180664 seconds
+124 ms ± 315 μs per loop (mean ± std. dev. of 7 runs, 10 loops each)
+27.1 ms ± 13.9 μs per loop (mean ± std. dev. of 7 runs, 10 loops each)
+
+ 	 Computing the sum of numbers in the range [0, value): 49999995000000
+
+
+ 	 Computing the sum of numbers in the range [0, value): 49999995000000
+
+Time taken by reduction operation with arrays for loop: 0.3178102970123291 seconds
+Time taken by reduction operation with arrays sum op: 0.023523330688476562 seconds
+309 ms ± 3.62 ms per loop (mean ± std. dev. of 7 runs, 1 loop each)
+3.06 ms ± 4.2 μs per loop (mean ± std. dev. of 7 runs, 100 loops each)
+
+ 	 Computing the sum of numbers in the range [0, value): 49999995000000
+
+
+ 	 Computing the sum of numbers in the range [0, value): 49999995000000
+
+Time taken by reduction operation with arrays for loop and numba: 0.005332469940185547 seconds
+Time taken by reduction operation with arrays sum op and numba: 0.003083467483520508 seconds
+4.32 ms ± 47.9 μs per loop (mean ± std. dev. of 7 runs, 100 loops each)
+2.77 ms ± 7.75 μs per loop (mean ± std. dev. of 7 runs, 100 loops each)
+
+ 	 Computing the sum of numbers in the range [0, value): 49999995000000
+
+
+ 	 Computing the sum of numbers in the range [0, value): 49999995000000
+
+
+real	1m1.953s
+user	0m30.348s
+sys	0m0.219s
+Terminado con 10**7
+Time taken by reduction operation: 1.7885172367095947 seconds
+1.78 s ± 364 μs per loop (mean ± std. dev. of 2 runs, 1 loop each)
+
+ 	 Computing the sum of numbers in the range [0, value): 4999999950000000
+
+Time taken by reduction operation with for loop: 1.2900826930999756 seconds
+Time taken by reduction operation with sum op: 0.2740750312805176 seconds
+1.24 s ± 3.52 ms per loop (mean ± std. dev. of 7 runs, 1 loop each)
+274 ms ± 138 μs per loop (mean ± std. dev. of 7 runs, 1 loop each)
+
+ 	 Computing the sum of numbers in the range [0, value): 4999999950000000
+
+
+ 	 Computing the sum of numbers in the range [0, value): 4999999950000000
+
+Time taken by reduction operation with arrays for loop: 3.223724126815796 seconds
+Time taken by reduction operation with arrays sum op: 0.03354334831237793 seconds
+3.12 s ± 40.6 ms per loop (mean ± std. dev. of 7 runs, 1 loop each)
+33.3 ms ± 36.1 μs per loop (mean ± std. dev. of 7 runs, 10 loops each)
+
+ 	 Computing the sum of numbers in the range [0, value): 4999999950000000
+
+
+ 	 Computing the sum of numbers in the range [0, value): 4999999950000000
+
+Time taken by reduction operation with arrays for loop and numba: 0.04426765441894531 seconds
+Time taken by reduction operation with arrays sum op and numba: 0.03039073944091797 seconds
+44 ms ± 13.7 μs per loop (mean ± std. dev. of 7 runs, 10 loops each)
+30.3 ms ± 102 μs per loop (mean ± std. dev. of 7 runs, 10 loops each)
+
+ 	 Computing the sum of numbers in the range [0, value): 4999999950000000
+
+
+ 	 Computing the sum of numbers in the range [0, value): 4999999950000000
+
+
+real	1m5.639s
+user	1m2.494s
+sys	0m0.750s
+Terminado con 10**8
